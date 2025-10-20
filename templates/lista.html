@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Pets</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+
+<body>
+    <h1>Cadastro de Pets</h1>
+    <form method="POST" action="/cadastrar">
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome">
+
+        <label for="raça">Raça:</label>
+        <input type="text" name="raça" id="raça">
+
+        <label for="idade">Idade:</label>
+        <input type="number" name="idade" id="idade">
+
+        <label for="porte">Porte:</label>
+        <input type="text" name="porte" id="porte">
+
+        <label for="especie">Especie:</label>
+        <input type="text" name="especie" id="especie">
+
+        <label for="peso">Peso:</label>
+        <input type="number" name="peso" id="peso">
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <h2>Pets Cadastrados</h2>
+    <ul>
+        {% for pet in Pets %}
+        <li>{{ pet.nome }} - {{ pet.raça }} - ({{pet.idade}} anos - {{ pet.porte }} - {{ pet.especie }} - {{ pet.peso
+            }})</li>
+        {% endfor %}
+    </ul>
+</body>
+
+</html>

@@ -40,14 +40,20 @@ def cadastrar():
     return redirect('/')
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> a0b545c (TIRANDO A BOSTA DE HEAD DAS PORRAS DOS ARQUIVOS)
 @app.route('/pets')
 def pets():
     pets = Pet.query.all()
     return render_template('pets.html', pets=pets)
 
+<<<<<<< HEAD
 
 >>>>>>> ef6d2e5 (update: pets cadastrados)
+=======
+>>>>>>> a0b545c (TIRANDO A BOSTA DE HEAD DAS PORRAS DOS ARQUIVOS)
 if __name__ == '__main__':
     with app.app_context():
         db.create_all()

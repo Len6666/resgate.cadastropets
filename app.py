@@ -39,6 +39,15 @@ def cadastrar():
 
     return redirect('/')
 
+<<<<<<< HEAD
+=======
+@app.route('/pets')
+def pets():
+    pets = Pet.query.all()
+    return render_template('pets.html', pets=pets)
+
+
+>>>>>>> ef6d2e5 (update: pets cadastrados)
 if __name__ == '__main__':
     with app.app_context():
         db.create_all()
